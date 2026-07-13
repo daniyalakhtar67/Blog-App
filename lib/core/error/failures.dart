@@ -1,5 +1,5 @@
 class Failures {
   final String message;
   Failure([this.message='An unexpected error occured']);
-
+  ok,
 }
